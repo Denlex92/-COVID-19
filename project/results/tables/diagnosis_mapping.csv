@@ -1,0 +1,26 @@
+﻿finding,diagnosis,count
+Pneumonia/Viral/COVID-19,COVID-19,504
+No Finding,Без находок,18
+Unknown,Не размечено,1
+todo,Не размечено,83
+Pneumonia,Прочие пневмонии,81
+Pneumonia/Aspiration,Прочие пневмонии,1
+Pneumonia/Bacterial,Прочие пневмонии,4
+Pneumonia/Bacterial/Chlamydophila,Прочие пневмонии,3
+Pneumonia/Bacterial/E.Coli,Прочие пневмонии,4
+Pneumonia/Bacterial/Klebsiella,Прочие пневмонии,10
+Pneumonia/Bacterial/Legionella,Прочие пневмонии,10
+Pneumonia/Bacterial/Mycoplasma,Прочие пневмонии,11
+Pneumonia/Bacterial/Nocardia,Прочие пневмонии,8
+Pneumonia/Bacterial/Staphylococcus/MRSA,Прочие пневмонии,1
+Pneumonia/Bacterial/Streptococcus,Прочие пневмонии,22
+Pneumonia/Fungal/Aspergillosis,Прочие пневмонии,2
+Pneumonia/Fungal/Pneumocystis,Прочие пневмонии,30
+Pneumonia/Lipoid,Прочие пневмонии,13
+Pneumonia/Viral/Herpes,Прочие пневмонии,3
+Pneumonia/Viral/Influenza,Прочие пневмонии,5
+Pneumonia/Viral/Influenza/H1N1,Прочие пневмонии,2
+Pneumonia/Viral/MERS-CoV,Прочие пневмонии,10
+Pneumonia/Viral/SARS,Прочие пневмонии,16
+Pneumonia/Viral/Varicella,Прочие пневмонии,6
+Tuberculosis,Туберкулёз,18
